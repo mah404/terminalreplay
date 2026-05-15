@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>terminalreplay</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><strong>terminalreplay</strong><a href="#cli">CLI</a><a href="#themes">Themes</a></nav>
+    <div class="hero-copy">
+      <p>screen recording for developers — but terminal-native</p>
+      <h1>Record terminal stories. Replay them beautifully.</h1>
+      <span>Build tutorials, onboarding flows, bug reproductions, and demos from real shell sessions.</span>
+    </div>
+    <section class="terminal-card">
+      <div class="chrome"><i></i><i></i><i></i></div>
+      <pre id="demo"></pre>
+    </section>
+  </header>
+  <main>
+    <section class="grid">
+      <article><h2>Record</h2><p>PTY-backed capture with timing, ANSI output, and interactive shells.</p></article>
+      <article><h2>Replay</h2><p>Seekable, cinematic playback with polished developer ergonomics.</p></article>
+      <article><h2>Export</h2><p>Share as HTML, GIF, MP4, or frame sequences for any workflow.</p></article>
+    </section>
+    <section id="themes">
+      <h2>Built for visual storytelling</h2>
+      <div class="swatches">
+        <span>cyberpunk</span><span>dracula</span><span>nord</span><span>matrix</span><span>github dark</span><span>hacker green</span>
+      </div>
+    </section>
+    <section id="cli" class="cli">
+      <h2>CLI-first, creator-ready</h2>
+      <pre>terminalreplay record
+terminalreplay replay session.tr --cinematic
+terminalreplay export session.tr --gif
+terminalreplay export session.tr --video</pre>
+    </section>
+  </main>
+  <footer>Built for tutorials, onboarding, bug reports, demos, and developer storytelling.</footer>
+  <script src="./script.js"></script>
+</body>
+</html>

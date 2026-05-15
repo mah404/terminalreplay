@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "demo",
+  "shell": "bash",
+  "createdAt": "2026-05-15T12:00:00.000Z",
+  "width": 100,
+  "height": 30,
+  "duration": 2600,
+  "events": [
+    { "time": 0, "type": "output", "data": "$ " },
+    { "time": 150, "type": "output", "data": "npm test\r\n" },
+    { "time": 850, "type": "output", "data": "✓ 42 tests passed\r\n$ " },
+    { "time": 1200, "type": "output", "data": "terminalreplay export demo.tr --gif\r\n" },
+    { "time": 2600, "type": "output", "data": "✔ Export complete\r\n" }
+  ]
+}
